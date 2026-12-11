@@ -3,7 +3,8 @@
 **내장 음원 재생 및 USB DAC 사용자에게 특화된 자체 음장과 음원 복원 기능을 갖춘 고음질 음악 플레이어**
 
 **[Google Play 설치 Link](https://play.google.com/store/apps/details?id=com.popup.meataudio)**
-· [복원 모델 릴리즈 Link](https://github.com/t4s4t4/MeatAudio/releases)
+
+[복원 모델 릴리즈 Link](https://github.com/t4s4t4/MeatAudio/releases)
 
 ## 주요 기능
 - **USB DAC 직접 출력** — USB DAC 이용 시, DAC로 직접 출력하여 원음 그대로 소리를 전달합니다.
@@ -15,9 +16,9 @@
  . Pre-emphasis - 잡음과 손실에 취약한 대역을 증폭하여 소리를 또렷하게 합니다.
 
 ## 복원 모델 사용 방법
-1. Google Play에서 Meat Audio를 설치
+1. Google Play에서 Meat Audio 앱 설치
 2. 음원 복원(앱 하단 3번째 메뉴) 메뉴에서 **모델 선택**
-3. 원하는 모델을 골라 다운로드합니다.
+3. 원하는 모델을 골라 다운로드
 
 * 모델을 받으려면 인터넷 연결이 필요합니다.
 
