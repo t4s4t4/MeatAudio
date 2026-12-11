@@ -47,8 +47,8 @@ NPU 세대/칩셋별로 모델이 구분되며, 지원하는 칩셋이여도 기
     <td><img width="240" alt="음원 목록" src="https://github.com/user-attachments/assets/e00b58ee-e43e-4068-a0f7-19124273a763"></td>
     <td><img width="240" alt="재생 화면" src="https://github.com/user-attachments/assets/0531a288-65bc-4099-9cd7-356468bf7398"></td>
     <td><img width="240" alt="이퀄라이저" src="https://github.com/user-attachments/assets/8be606dc-9c3f-43c8-babf-8bebc7d412b4"></td>
-    <td><img width="240" alt="음장 효과" src="https://github.com/user-attachments/assets/8b2a3e7a-f0cb-44d0-b546-14f8c22b8ea4"></td>
     <td><img width="240" alt="음원 복원" src="https://github.com/user-attachments/assets/e55a6361-9ca7-4eac-ad44-3b85aa02a7b9"></td>
+    <td><img width="240" alt="음장 효과" src="https://github.com/user-attachments/assets/8b2a3e7a-f0cb-44d0-b546-14f8c22b8ea4"></td>
   </tr>
 </table>
 
