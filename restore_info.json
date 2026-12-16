@@ -19,7 +19,7 @@
     { "name": "5.0 Nano\nTreble", "min_npu": 73 },
     { "name": "5.0 Lite", "min_npu": 81 },
     { "name": "5.0 Lite\nTreble", "min_npu": 75 },
-    { "name": "5.0\nHigh", "min_npu": 81 },
+    { "name": "5.0\nHigh", "min_npu": 81 }
   ],
   "npu_groups": [
     {
