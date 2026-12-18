@@ -4,12 +4,12 @@
     "ko": [
       "sogogi-5.0 : 초기 모델\nsogogi-5.2 : 품질 개선 모델, 성능을 더 요구합니다.",
       "Nano : 고효율 모델로 부하가 적습니다.\nLite : 품질과 부하의 균형을 맞춘 모델입니다.",
-      "High : 고역대만 복원합니다.\nUltra-High : 초고역대만 복원합니다.\nTreble : 고역~초고역대만 복원합니다."
+      "High : 고역대만 복원합니다.\nTreble : 고역~초고역대만 복원합니다."
     ],
     "en": [
       "sogogi-5.0 : Initial model\nsogogi-5.2 : Quality-improved model, requires more performance.",
       "Nano : High-efficiency model with a lighter load.\nLite : A model that balances quality and load.",
-      "High : Restores only the high band.\nUltra-High : Restores only the ultra-high band.\nTreble : Restores only the high to ultra-high bands."
+      "High : Restores only the high band.\nTreble : Restores only the high to ultra-high bands."
     ]
   },
   "table_title": {
@@ -18,10 +18,12 @@
   },
   "models": [
     { "name": "5.0 Nano", "min_npu": 73 },
-    { "name": "5.0 Nano\nTreble", "min_npu": 73 },
     { "name": "5.0 Lite", "min_npu": 81 },
-    { "name": "5.0 Lite\nTreble", "min_npu": 75 },
-    { "name": "5.0\nHigh", "min_npu": 81 }
+    { "name": "5.0\nHigh", "min_npu": 81 },
+    { "name": "5.2 Nano", "min_npu": 73 },
+    { "name": "5.2 Nano\nTreble", "min_npu": 73 },
+    { "name": "5.2 Lite", "min_npu": 81 },
+    { "name": "5.2 Lite\nTreble", "min_npu": 75 }
   ],
   "npu_groups": [
     {
@@ -34,11 +36,13 @@
         {
           "soc": "SM8850",
           "speeds": {
-            "5.0 Nano": "2.7",
-            "5.0 Nano Treble": "4.0",
+            "5.0 Nano": "3.0",
             "5.0 Lite": "1.5",
-            "5.0 Lite Treble": "2.2",
-            "5.0 High": "1.3"
+            "5.0 High": "1.3",
+            "5.2 Nano": "2.7",
+            "5.2 Nano Treble": "3.3",
+            "5.2 Lite": "1.4",
+            "5.2 Lite Treble": "1.7"
           }
         }
       ]
@@ -49,9 +53,7 @@
         {
           "soc": "SM8750",
           "speeds": {
-            "5.0 Nano": "2.4",
-            "5.0 Nano Treble": "3.8",
-            "5.0 Lite Treble": "2.0"
+            "5.0 Nano": "2.4"
           }
         }
       ]
@@ -66,8 +68,7 @@
         {
           "soc": "SM8550",
           "speeds": {
-            "5.0 Nano": "1.7",
-            "5.0 Nano Treble": "2.6"
+            "5.0 Nano": "1.7"
           }
         },
         "SM8635",
@@ -75,15 +76,44 @@
         {
           "soc": "SM7750",
           "speeds": {
-            "5.0 Nano": "1.4",
-            "5.0 Nano Treble": "2.4"
+            "5.0 Nano": "1.4"
+          },
+          "support": {
+            "5.2 Nano": false
           }
         },
-        "SM7675",
-        "SM7635",
-        "SM7550",
-        "SM6650",
-        "SM6450"
+        {
+          "soc": "SM7675",
+          "support": {
+            "5.2 Nano": false
+          }
+        },
+        {
+          "soc": "SM7635",
+          "support": {
+            "5.2 Nano": false
+          }
+        },
+        {
+          "soc": "SM7550",
+          "support": {
+            "5.2 Nano": false
+          }
+        },
+        {
+          "soc": "SM6650",
+          "support": {
+            "5.0 Nano": false,
+            "5.2 Nano": false
+          }
+        },
+        {
+          "soc": "SM6450",
+          "support": {
+            "5.0 Nano": false,
+            "5.2 Nano": false
+          }
+        }
       ]
     }
   ]
