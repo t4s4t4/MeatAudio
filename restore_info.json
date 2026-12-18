@@ -2,14 +2,14 @@
   "version": 1,
   "sections": {
     "ko": [
-      "sogogi-5.0 : 초기 모델\nsogogi-5.2 : 품질 개선 모델, 성능을 더 요구합니다.",
-      "Nano : 고효율 모델로 부하가 적습니다.\nLite : 품질과 부하의 균형을 맞춘 모델입니다.",
-      "High : 고역대만 복원합니다.\nTreble : 고역~초고역대만 복원합니다."
+      "sogogi-5.0 : 초기 모델\nsogogi-5.2 : 품질 개선 모델, 성능을 더 요구합니다",
+      "Nano : 고효율 모델로 부하가 적습니다\nLite : 품질과 부하의 균형을 맞춘 모델입니다",
+      "High : 고역대만 복원합니다\nTreble : 고역~초고역대만 복원합니다"
     ],
     "en": [
-      "sogogi-5.0 : Initial model\nsogogi-5.2 : Quality-improved model, requires more performance.",
-      "Nano : High-efficiency model with a lighter load.\nLite : A model that balances quality and load.",
-      "High : Restores only the high band.\nTreble : Restores only the high to ultra-high bands."
+      "sogogi-5.0 : Initial model\nsogogi-5.2 : Quality-improved model, requires more performance",
+      "Nano : High-efficiency model with a lighter load\nLite : A model that balances quality and load",
+      "High : Restores only the high band\nTreble : Restores only the high to ultra-high bands"
     ]
   },
   "table_title": {
